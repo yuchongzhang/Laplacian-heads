@@ -18,7 +18,9 @@ $$
 
 where $I$ is the identity matrix.
 
-In our project, we show that Laplacian heads improve the performance of transformers on various tasks (causal language modelling, image classification, and DINO self-supervised learning) by stronger smoothing, which roughly means tokens move towards a lower-dimensional structure in the representation space.
+In our project, we show that Laplacian heads improve the performance of transformers on various tasks by stronger smoothing, which roughly means tokens move towards a lower-dimensional structure in the representation space.
+
+![Poster](laplacian_neurips2026_poster.svg)
 
 ## Code
 
