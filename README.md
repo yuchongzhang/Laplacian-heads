@@ -9,6 +9,7 @@ P = \text{softmax}\left(\frac{QK^\top}{\sqrt{d_k}}\right),
 $$
 
 where $d_k$ is the query/key dimension and the model's attention mask is applied when needed.
+
 A **Laplacian head** uses $I-P$ and outputs
 
 $$
@@ -16,6 +17,10 @@ $$
 $$
 
 where $I$ is the identity matrix.
+
+In our project, we show that Laplacian heads improve the performance of transformers on various tasks (causal language modelling, image classification, and DINO self-supervised learning) by stronger smoothing, which roughly means tokens move towards a lower-dimensional structure in the representation space.
+
+## Code
 
 The paper contains experiments on three different tasks.
 
