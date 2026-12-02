@@ -209,13 +209,12 @@ python -m measurements.plot --input-dir outputs/pca --output-dir outputs/pca-fig
 ## Citation
 
 ```bibtex
-@misc{zhang2026laplacianheads,
-  title={Laplacian Heads Improve Transformers by Smoothing Token Representations},
-  author={Yuchong Zhang and Vardan Papyan},
-  year={2026},
-  eprint={2602.09297},
-  archivePrefix={arXiv},
-  primaryClass={cs.LG},
-  url={https://arxiv.org/abs/2602.09297}
+@inproceedings{
+zhang2026laplacian,
+title={Laplacian Heads Improve Transformers by Smoothing Token Representations},
+author={Yuchong Zhang and Vardan Papyan},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=o6wVXdc2L1}
 }
 ```
